@@ -1,17 +1,28 @@
-# feira_conecta
+# FeiraConecta
 
-A new Flutter project.
+O **FeiraConecta** é um aplicativo desenvolvido com Flutter como proposta de valorização do comércio local de Feira de Santana – BA.
 
-## Getting Started
+## Objetivo
 
-This project is a starting point for a Flutter application.
+Facilitar a conexão entre consumidores e lojistas locais, permitindo encontrar produtos disponíveis para pronta entrega em estabelecimentos próximos.
 
-A few resources to get you started if this is your first Flutter project:
+## Funcionalidades
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Cadastro e autenticação de usuários.
+- Área destinada aos lojistas.
+- Cadastro e gerenciamento de produtos.
+- Publicações e feed de lojas.
+- Busca de produtos.
+- Geolocalização para encontrar estabelecimentos próximos.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Tecnologias utilizadas
+
+- Flutter
+- Dart
+- Firebase (quando aplicável)
+
+## Projeto acadêmico
+
+Projeto desenvolvido como Trabalho de Conclusão de Curso (TCC), com foco no fortalecimento do comércio local por meio da tecnologia.
+
+**FeiraConecta – Valorizando o comércio local.**
