@@ -10,6 +10,10 @@ class AuthRepository {
   /// Emite um evento sempre que alguém entra ou sai.
   Stream<User?> get estadoDeSessao => _auth.authStateChanges();
 
+    /// Acompanha o perfil do usuário em tempo real.
+  Stream<Map<String, dynamic>?> perfil(String uid) =>
+      _db.collection('users').doc(uid).snapshots().map((d) => d.data());
+
   Future<void> cadastrar({
     required String nome,
     required String email,
